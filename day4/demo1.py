@@ -7,12 +7,12 @@ print(f"city = {City.upper()}")
 
 
 
-def fug1():
+def show_details():
     if Age<=18:
         print(f"Minor")
     elif Age>=18 and Age<=59:
         print(f"Adult")
     else:
         print(f"Senior Citizen") 
-fug1()
+show_details()
 
