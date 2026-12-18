@@ -1,0 +1,7 @@
+def element():
+    list1 = [11,22,33,44,55]
+    print(f"list = {list}")
+
+    for i in range(0,5):
+        print(f"{list1[i]}")
+element()        
