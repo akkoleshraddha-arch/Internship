@@ -11,5 +11,5 @@ def fun():
         if i not in list2:
             list2.append(i)
 
-    print(f"list after removing deplicate : ",list2)
+    print(f"list after removing duplicate : ",list2)
 fun()            

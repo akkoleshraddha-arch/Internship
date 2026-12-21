@@ -16,9 +16,9 @@ def fun():
     print(f"list2 ={list2}")  
     list3 = []
     for i in list:
-     list3.append(i)
+         list3.insert(i)
     for i in list2:
-     list3.append(i)
-    
+         list3.insert(i)
+        
     print(f"merge_list : {list3}")
 fun()    
