@@ -7,11 +7,11 @@ def fun():
 
     print(f"list ={list}")
     a=int(input("Enter element to remove: "))
-    list2 = []
-    for i in list:
-        if i != a:
-            list2.append(i)
-   
-    print(f"list after remove element :{list2}")
+
+    list.remove(a)
+    print(f"list after remove element :{list}")
+
+    list.clear()
+    print(f"list after clear element : {list}")
 fun()    
          
