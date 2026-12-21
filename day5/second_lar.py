@@ -6,16 +6,9 @@ def fun():
         list.append(num)
 
     print(f"list ={list}")
-    largest = list[0]
-    second = None
-
-    for i in list:
-        if i > largest:
-            second = largest
-            largest = i
-        elif i != largest and (second is None or i > second):
-            second = i
-
+    list.sort()
+    list.reverse()
+    print("sorted list =", list)
     
-    print("Second Largest Element:", second)
+    print("Second Largest Element =", list[1])
 fun()    
