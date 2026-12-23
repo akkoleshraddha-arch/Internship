@@ -4,4 +4,4 @@ def fun():
     lenght=lambda n : len(n)
     lenght_list=list(map(lenght,str))
     print(f"lenght of string: {lenght_list}")
-fun()    
+fun    
