@@ -1,15 +1,55 @@
-def fun():
-    std_management ={
-        "name":"Rani",
-        "marks":80
-        
-    }
-    for i in std_management:
-        print(f"{i} :{std_management[i]}")
-    std_management['name']="Shraddha"
-    std_management['marks']=78
-    print(f"after addint new student: {std_management}")
+def std_management():
     
+    std = [
+        {"name": "Trupti", "marks": 92.27},
+        {"name": "Tanvi", "marks": 93.27},
+        {"name": "Maithili", "marks": 94.27},
+        {"name": "Gayatri", "marks": 95.27},
+        {"name": "Eshita", "marks": 95.28}
+    ]
+    print("Initial records:", std)
+
+    
+    new_name = input("\nEnter new student name to add: ")
+    new_marks = float(input("Enter marks: "))
+    std.append({"name": new_name, "marks": new_marks})
+    print("After adding:", std)
+
+    
+    search_name = input("\nEnter student name to search: ")
+    found = False
+    for student in std:
+        if student["name"].lower() == search_name.lower():
+            print(f"Found: {student['name']} - {student['marks']}")
+            found = True
+            break
+    if not found:
+        print("Student not found.")
+
+    
+    update_name = input("\nEnter student name to update marks: ")
+    for student in std:
+        if student["name"].lower() == update_name.lower():
+            student["marks"] = float(input("Enter updated marks: "))
+            print("After updating:", std)
+            break
+    else:
+        print("Student not found.")
+
+    
+    delete_name = input("\nEnter student name to delete: ")
+    for student in std:
+        if student["name"].lower() == delete_name.lower():
+            std.remove(student)
+            print("After deleting:", std)
+            break
+    else:
+        print("Student not found.")
+
+    
+    if std:
+        topper = max(std, key=lambda s: s["marks"])
+        print(f"\nTopper: {topper['name']} with {topper['marks']} marks")
 
 
-fun()        
+std_management()
