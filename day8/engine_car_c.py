@@ -16,7 +16,8 @@ class Car:
         print(f"brand: {self.brand}")
         e1.print_details()    
 
-c1 = Car()
-c1.print_details()
-e1 = Engine(c1)
+
+e1 = Engine()
 e1.print_details()
+c1 = Car(e1)
+c1.print_details()
