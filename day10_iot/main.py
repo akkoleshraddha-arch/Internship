@@ -29,7 +29,7 @@ while True:
          s2.delete_record()
     elif choice==5:
          s2.check_threshold()
-         s2.display_record()
+         s2.desplay_soil_moisture()
     elif choice==6:     
          print(f"thank you...!!")
          break
